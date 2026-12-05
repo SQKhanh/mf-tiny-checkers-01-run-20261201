@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/SQKhanh/mf-tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/SQKhanh/mf-tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Deterministic 4 KB Python 3.13 checkers engine using a quantized 12-unit 6-bit SCReLU SWAR-NNUE and PVS/TT/Aspiration/LMR/History+Malus search.
+Deterministic 4 KB Python 3.13 checkers engine using a quantized 16-unit Q=30 SCReLU SWAR-NNUE, 262K Zobrist TT, cross-move repetition guard, anti-trade contempt, and PVS/Aspiration/LMR/History+Malus/Mopup search.
 
 ## Run it
 
